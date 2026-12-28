@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">Garmin Connect</string>
+    <string name="title_activity_login">Sign In</string>
+    <string name="prompt_email">Email or Username</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign In</string>
+    <string name="action_sign_in_short">Sign In</string>
+    <string name="welcome">Welcome back,</string>
+    <string name="invalid_username">Not a valid username</string>
+    <string name="invalid_password">Password must be &gt;5 characters</string>
+    <string name="login_failed">Login failed</string>
+
+    <string name="hint_enter_name">Enter your name</string>
+    <string name="btn_save_data">Save Data</string>
+    <string name="btn_load_data">Load Data</string>
+    <string name="btn_clear_data">Clear Data</string>
+    <string name="saved_data_placeholder">Saved data will appear here</string>
+
+    <string name="login_title">Garmin Connect</string>
+    <string name="login_subtitle">Track your activities, health stats &amp; daily goals</string>
+    <string name="app_logo_desc">Garmin Connect Emblem</string>
+    <string name="prompt_username">Username or Email</string>
+    <string name="btn_login">Sign In</string>
+    <string name="btn_clear_login">Clear Saved Credentials</string>
+    <string name="no_saved_user">No saved credentials</string>
+
+    <string name="no_workouts_title">No Activities Logged Yet</string>
+    <string name="no_workouts_desc">Tap + above to record your first run, ride, swim, or walk.</string>
+    <string name="no_matching_workouts_title">No Matching Activities</string>
+    <string name="no_matching_workouts_desc">Try clearing your search or selecting a different sport filter.</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_activities">Activities</string>
+    <string name="nav_coach">Coach</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_more">More</string>
+
+    <!-- Coach / Fitness Tutor -->
+    <string name="coach_title">Fitness Coach</string>
+    <string name="coach_search_hint">Search exercises or muscles...</string>
+    <string name="coach_load_more">Load More Exercises</string>
+    <string name="coach_retry">Retry Live API</string>
+    <string name="coach_log_session">Log Completed Session</string>
+    <string name="more_fitness_coach">Fitness Tutor &amp; Coach</string>
+    <string name="more_fitness_coach_sub">Live guided exercises via wger REST API</string>
+
+    <!-- Home Sections -->
+    <string name="section_todays_activity">Today\'s Activity</string>
+    <string name="section_in_focus">In Focus</string>
+    <string name="section_at_a_glance">At a Glance</string>
+    <string name="action_see_all">See All</string>
+    <string name="action_sync_now">Sync Now</string>
+
+    <!-- Device & More -->
+    <string name="device_name">Forerunner 965</string>
+    <string name="device_full_name">Garmin Forerunner 965</string>
+    <string name="more_account_storage">Account &amp; Local Storage</string>
+    <string name="more_account_storage_sub">Manage saved session &amp; Room workout records</string>
+    <string name="more_all_activities">All Activities</string>
+    <string name="more_favorites">Favorite Activities</string>
+    <string name="more_sign_out">Sign Out</string>
+</resources>
